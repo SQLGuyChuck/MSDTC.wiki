@@ -15,6 +15,9 @@ This article helped me solve issues: http://support.microsoft.com/kb/306843 and
 * MS [Technet article](https://technet.microsoft.com/en-us/library/cc753510.aspx) on this subject for Windows 2008 and Windows 7.
 * MS DTCPing.exe tool can be run on both servers at same time to look for issues.
 
+![MSDTC Part 1 Security Settings Change](https://github.com/SQLGuyChuck/MSDTC/blob/master/Windows.SP2.MSDTC.Change.and.FixP1.jpg)
+![MSDTC Part 2 Security Settings Change](https://github.com/SQLGuyChuck/MSDTC/blob/master/Windows.SP2.MSDTC.Change.and.FixP2.jpg)
+
 Quick t-sql tests:
 `begin distributed tran`
 `select * from [remoteservername].master.sys.sysprocesses`
